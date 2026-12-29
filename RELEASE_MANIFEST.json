@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_martinez_model.pth",
+      "run": "po_martinez",
+      "sha256": "4234630c5ea48d337d51340ba9af56ba5d8e3eef871616a8df1b4f4e5cec1951",
+      "mb": 4.4
+    }
+  ]
+}
