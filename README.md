@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| 3D lifting baseline (Martinez) | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.445 | 1 / 1 |
+| 3D lifting baseline (Martinez) | `perception.pose_keypoint` | supervised | from_scratch, S budget | pass | 0.445 | 5 / 5 |
 
 ## Method
 
@@ -27,6 +27,12 @@ Value: skill = 1 - MPJPE / MPJPE of the mean pose.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `po_martinez` | 0.445 | 0.000 | 0.300 | 0.211 -> 0.123 | pass |
+| 778 | `po_martinez_s778` | 0.444 | 0.000 | 0.300 | 0.205 -> 0.123 | pass |
+| 779 | `po_martinez_s779` | 0.445 | 0.000 | 0.300 | 0.210 -> 0.123 | pass |
+| 780 | `po_martinez_s780` | 0.445 | 0.000 | 0.300 | 0.205 -> 0.123 | pass |
+| 781 | `po_martinez_s781` | 0.445 | 0.000 | 0.300 | 0.206 -> 0.123 | pass |
+
+All 5 finished seeds: mean 0.445, range 0.444 - 0.445 (failed runs included).
 
 ![training loss](curve.png)
 

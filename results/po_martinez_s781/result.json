@@ -1,0 +1,32 @@
+{
+  "model": "po_martinez_s781",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "MPJPE_skill",
+  "value": 0.44515621250705795,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 01:13:43",
+  "extra": {
+    "params": 1102887,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 256,
+    "train_min": 0.4,
+    "mpjpe_m": 0.1210084930062294,
+    "mpjpe_mean_pose_m": 0.21809470653533936,
+    "peak_vram_gb": 0.06,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.20580269992351533,
+  "last10_loss": 0.12284826039336622,
+  "steps": 8000,
+  "gpu_h": 0.006,
+  "end": "2026-12-30 01:14:05"
+}
